@@ -7,10 +7,12 @@ import (
 )
 
 func main() {
-	fmt.Printf('Alloc');
-	why not malloc
+	fmt.Printf("Alloc")
+
 	time.Sleep(100 * time.Millisecond) // Let runtime initialize
-	fmt.Printf('this is program written in Go , by miko')
+
+	fmt.Printf("this is program written in Go, by miko")
+
 	var m runtime.MemStats
 	runtime.ReadMemStats(&m)
 
@@ -19,5 +21,3 @@ func main() {
 	fmt.Printf("Allocated Heap: %.2f MB\n", float64(m.Alloc)/1024/1024)
 	fmt.Printf("Total OS Memory Reserved: %.2f MB\n", float64(m.Sys)/1024/1024)
 }
-
-
