@@ -8,7 +8,7 @@ import (
 
 func main() {
 	http.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) {
-		fmt.Fprintln(w, "Hello from Go!")
+		fmt.Fprintln(w, "Hello from Go tt!")
 	})
 
 	port := os.Getenv("PORT")
