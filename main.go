@@ -77,7 +77,7 @@ func monitor() {
 
 func main() {
 	http.HandleFunc("/", func(w http.ResponseWriter, r *http.Request) {
-		fmt.Fprintln(w, "Hello from Go tt!")
+		fmt.Fprintln(w, "Hello from Go miko!")
 	})
 
 	port := os.Getenv("PORT")
@@ -85,7 +85,7 @@ func main() {
 		port = "8080"
 	}
 
-	fmt.Println("Go server listening on port", port)
+	fmt.Println("Go server listening on portt", port)
 
 	go monitor()
 
